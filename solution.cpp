@@ -31,7 +31,6 @@
 #include <optional>
 #include "progtest_solver.h"
 #include "sample_tester.h"
-#endif /* __PROGTEST__ */
 
 class CSentinelHacker
 {
@@ -99,7 +98,6 @@ class CSentinelHacker
 
 };
 
-// TODO: CSentinelHacker implementation goes here
 bool CSentinelHacker::seqSolve(const std::vector<uint64_t>& fragments, CBigInt& res) {
   if (fragments.empty()) {
       return false;
@@ -429,7 +427,6 @@ void CSentinelHacker::stop() {
 
 }
 //-------------------------------------------------------------------------------------------------------------------------------------------------------------
-#ifndef __PROGTEST__
 int                                    main                                    ()
 {
   using namespace std::placeholders;
@@ -466,4 +463,3 @@ int                                    main                                    (
   
   return EXIT_SUCCESS;
 }
-#endif /* __PROGTEST__ */
